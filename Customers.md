@@ -1,9 +1,8 @@
 ### GET /api/Customers
-Parâmetros: Nenhum
-  Retorno: Lista de Customer
+Parâmetros: Nenhum  Retorno: Lista de Customer
 
 ### GET /api/Customers/{id}
-Parâmetros: id INT
+Parâmetros: id
 Retorno: Customer
 
 ### POST /api/Customers
