@@ -1,9 +1,3 @@
-# Schema
-id: int<br/>
-name: string?<br/>
-expertise: string?<br/>
-process: List<Process>?
-
 ### GET /api/Lawyers
 Retorna a lista de todos os advogados<br/>
 Parâmetros: Nenhum<br/>
