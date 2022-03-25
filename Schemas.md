@@ -15,4 +15,10 @@ name: string?<br/>
 info: List<Info><br/>
 process: List<Process><br/>
 
+# Lawyers
+id: int<br/>
+name: string?<br/>
+expertise: string?<br/>
+process: List<Process>?
+
 
