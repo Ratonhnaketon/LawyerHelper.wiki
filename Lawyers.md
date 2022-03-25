@@ -1,19 +1,19 @@
 ### GET /api/Lawyers
-Parâmetros: Nenhum
+Parâmetros: Nenhum<br/>
 Retorno: lista de Lawyers
 
 ### GET /api/Lawyers/{id}
-Parâmetros: id
+Parâmetros: id<br/>
 Retorno: Lawyers
 
-POST /api/Lawyers
-Parâmetros: Lawyer
+### POST /api/Lawyers
+Parâmetros: Lawyer<br/>
 Retorno: Lawyer
 
-PUT /api/Lawyers/{id}
-Parâmetros: id
+### PUT /api/Lawyers/{id}
+Parâmetros: id<br/>
 Retorno: Nenhum
 
-DELETE /api/Lawyers/{id}
-Parâmetros: id
+### DELETE /api/Lawyers/{id}
+Parâmetros: id<br/>
 Retorno: Nenhum
