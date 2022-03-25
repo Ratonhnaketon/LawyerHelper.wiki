@@ -10,7 +10,7 @@ Retorno: List<Lawyers> lawyers
 
 ### GET /api/Lawyers/{id}
 Parâmetros: int id<br/>
-Retorno: List<Lawyers>
+Retorno: Lawyer lawyer
 
 ### POST /api/Lawyers
 Parâmetros: Lawyer lawyer<br/>
