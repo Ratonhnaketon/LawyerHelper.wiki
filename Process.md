@@ -19,12 +19,12 @@ Parâmetros: int id, Process process<br/>
 Retorno: Nenhum
 
 ### DELETE /api/Process/{id}
-Deleta o processo, info, history e relações com Lawyer e Customers se houver<br/>
+Deleta o processo, informação, história e relações com advogados e clientes se houver<br/>
 Parâmetros: int id<br/>
 Retorno: Nenhum
 
 ### POST /api/Process/{id}/info
-Adiciona uma nova info no processo especificado pelo id<br/>
+Adiciona uma nova informação no processo especificado pelo id<br/>
 Parâmetros: int id, Info info<br/>
 Retorno: Process
 
@@ -34,21 +34,21 @@ Parâmetros: int id, History history<br/>
 Retorno: Process
 
 ### DELETE /api/Process/{id}/info/{infoId}
-Deleta a info especificada pelo infoId no processo especificado pelo id<br/>
+Deleta a informação especificada pelo infoId no processo especificado pelo id<br/>
 Parâmetros: int id, int infoId<br/>
 Retorno: Nenhum
 
 ### DELETE /api/Process/{id}/historyId/{historyId}
-Deleta a history especificada pelo historyId no processo especificado pelo id<br/>
+Deleta a história especificada pelo historyId no processo especificado pelo id<br/>
 Parâmetros: int id, int historyId<br/>
 Retorno: Nenhum
 
 ### DELETE /api/Process/{id}/customer/{customersId}
-Deleta a relação entre o Process e o Customer da Process_Relation<br/>
+Deleta a relação entre o processo e o cliente da Process_Relation<br/>
 Parâmetros: id, customersId<br/>
 Retorno: Nenhum
 
 ### DELETE /api/Process/{id}/lawyer/{lawyerId}
-Deleta a relação entre o Process e o Lawyer da Process_Relation<br/>
+Deleta a relação entre o processo e o advogado da Process_Relation<br/>
 Parâmetros: int id, int lawyerId<br/>
 Retorno: Nenhum
