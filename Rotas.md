@@ -7,8 +7,8 @@
 * POST /api/Customers
 * PUT /api/Customers/{id}
 * DELETE /api/Customers/{id}
-* POST /api/Customers{id}/info
-* DELETE /api/Customers{id}/info/{infoId}
+* POST /api/Customers/{id}/info
+* DELETE /api/Customers/{id}/info/{infoId}
 
 ## Lawyers
 
@@ -16,7 +16,7 @@
 * GET /api/Lawyers{id}
 * POST /api/Lawyers
 * PUT /api/Lawyers/{id}
-* DELETE /api/Customers{id}
+* DELETE /api/Customers/{id}
 
 ## Process
 
@@ -25,9 +25,9 @@
 * POST /api/Process
 * PUT /api/Process/{id}
 * DELETE /api/Process/{id}
-* POST /api/Customers{id}/info
-* POST /api/Customers{id}/history
-* DELETE /api/Customers{id}/info/{infoId}
-* DELETE /api/Customers{id}/historyId/{historyId}
-* DELETE /api/Customers{id}/customer/{customersId}
-* DELETE /api/Customers{id}/lawyer/{lawyerId}
+* POST /api/Process/{id}/info
+* POST /api/Process/{id}/history
+* DELETE /api/Process/{id}/info/{infoId}
+* DELETE /api/Process/{id}/historyId/{historyId}
+* DELETE /api/Process/{id}/customer/{customersId}
+* DELETE /api/Process/{id}/lawyer/{lawyerId}
