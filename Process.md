@@ -1,7 +1,7 @@
 ## Schema de Process
 Id: int<br/>
-Description: string?<br/>
-Deadline: Datetime<br/>
+Description: string<br/>
+Deadline: Datetime?<br/>
 State: int<br/>
 lawyersIds: List<int>?<br/>
 customersIds: List<int?><br/>
