@@ -10,3 +10,4 @@ E possui 6 models:
 * Info
 * Lawyers
 * Process
+* Process_Relation
