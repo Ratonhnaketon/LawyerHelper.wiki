@@ -1,5 +1,6 @@
 ### GET /api/Customers
-Parâmetros: Nenhum  Retorno: Lista de Customer
+Parâmetros: Nenhum<br/>
+Retorno: Lista de Customer
 
 ### GET /api/Customers/{id}
 Parâmetros: id
