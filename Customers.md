@@ -1,9 +1,3 @@
-## Schema
-id: int<br/>
-name: string?<br/>
-info: List<Info><br/>
-process: List<Process><br/>
-
 ### GET /api/Customers
 Retorna a lista com todos os clientes<br/>
 Parâmetros: Nenhum<br/>
