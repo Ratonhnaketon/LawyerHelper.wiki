@@ -1,3 +1,15 @@
+## Schema de Process
+Id: int<br/>
+Description: string?<br/>
+Deadline: Datetime<br/>
+State: int<br/>
+lawyersIds: List<int>?<br/>
+customersIds: List<int?><br/>
+history: List<History>?<br/>
+lawyers: List<Lawyers>?<br/>
+customers: List<Customers>?<br/>
+
+
 ### GET /api/Process
 Retorna todos os processos<br/>
 Parâmetros: Nenhum<br/>
